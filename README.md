@@ -12,11 +12,12 @@ This is a fresh profile where I'll be uploading projects, and other things that 
 ## Tools and Tech
 - Linux (Ubuntu), Bash, Python
 - Git, GitHub
+- Kubernetes
 - Docker
 - GitHub Actions
-- AWS (EC2, S3, IAM, VPC)
+- AWS
 - Terraform
-
+- Prometheus
 
 ## A Bit About Myself
 - I have a dog, who’s in my profile picture.
